@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="monospace">
+  <rect width="800" height="600" fill="#191919"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#B8B9ED"/>
+    </marker>
+  </defs>
+  <text x="400" y="70" text-anchor="middle" font-size="44" fill="#B8B9ED">muse</text>
+  <text x="400" y="105" text-anchor="middle" font-size="16" fill="#FF7F50">audio → transcript → summary → alert</text>
+  <g font-size="20" text-anchor="middle">
+    <g stroke="#B8B9ED" stroke-width="2" fill="none">
+      <rect x="60" y="170" width="190" height="80" rx="8"/>
+      <rect x="305" y="170" width="190" height="80" rx="8"/>
+      <rect x="550" y="170" width="190" height="80" rx="8"/>
+      <rect x="550" y="380" width="190" height="80" rx="8"/>
+      <rect x="305" y="380" width="190" height="80" rx="8" stroke="#FF7F50"/>
+      <rect x="60" y="380" width="190" height="80" rx="8"/>
+    </g>
+    <g fill="#B8B9ED">
+      <text x="155" y="205">cameras</text><text x="155" y="230" font-size="14" fill="#888">RTSP feeds</text>
+      <text x="400" y="205">pelican</text><text x="400" y="230" font-size="14" fill="#888">ffmpeg ingest</text>
+      <text x="645" y="205">transcribe</text><text x="645" y="230" font-size="14" fill="#888">S3 + AWS</text>
+      <text x="645" y="415">parrot</text><text x="645" y="440" font-size="14" fill="#888">summarize + tag</text>
+      <text x="400" y="415" fill="#FF7F50">owl</text><text x="400" y="440" font-size="14" fill="#888">gRPC + SQLite</text>
+      <text x="155" y="415">pigeon</text><text x="155" y="440" font-size="14" fill="#888">email alerts</text>
+    </g>
+    <g stroke="#B8B9ED" stroke-width="2" marker-end="url(#a)">
+      <line x1="250" y1="210" x2="300" y2="210"/>
+      <line x1="495" y1="210" x2="545" y2="210"/>
+      <line x1="645" y1="250" x2="645" y2="375"/>
+      <line x1="550" y1="420" x2="500" y2="420"/>
+      <line x1="305" y1="420" x2="255" y2="420"/>
+    </g>
+  </g>
+  <text x="400" y="540" text-anchor="middle" font-size="16" fill="#888">Go microservices · gRPC · Docker Compose · Claude API</text>
+</svg>

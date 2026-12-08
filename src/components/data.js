@@ -1,38 +1,39 @@
 export const projects = [
   {
     id: 0,
-    title: "Golang Terminal Geolocation AR Game",
-    subtitle: "Golang",
-    description: "A game built entirely in Golang, uses a terminal to play a Pokemon-Go merged with Factorio-like game. Using any terminal type, on any OS, or device that connects to uses GPS, or connected to WiFi. You place locations in the real world, manage a network of locations to gather resources from, using your collection of 'workers' to gather these resources. Over time, unravel the secrets of the world around you. Visit cities, forests, mountains, and other important real-world landmarks to progress.",
-    image: "./ar-game.jpeg",
-    link: "https://github.com/JeffMuter/Prism",
+    title: "mangaMaker",
+    subtitle: "TypeScript, Node, Image Generation APIs",
+    description:
+      "Turns a short brief into a finished manga of 1 to 25 pages that you can read in the browser or export as PDF/CBZ. An eight-stage deterministic pipeline keeps characters looking like themselves across up to 125 panels, checks every image before it's used, and enforces a cost ceiling before each paid API call. It has no runtime dependencies, and its 793 tests run against mock providers only.",
+    image: "./mangamaker.jpg",
+    link: "https://github.com/JeffMuter/mangaMaker",
   },
   {
     id: 1,
-    title: "Template Server",
-    subtitle: "Golang, HTML, CSS",
+    title: "muse",
+    subtitle: "Golang, gRPC, Docker, AWS, Claude API",
     description:
-      "Built out an HTTP server, router, with advanced authentication techniques to deliver extremely fast web pages to the user from the server side, dynamic rendering using Golang's Templating capabilities, inserting data into the HTML",
-    image: "./template-server.jpeg",
-    link: "https://github.com/JeffMuter/template-server",
+      "An audio pipeline of Go microservices for meeting transcription and topic alerts. RTSP feeds are ingested with ffmpeg and transcribed, then summarized and tagged by an LLM, and anything matching a watched topic triggers an email. A single gRPC service owns the SQLite database, so no other service can send it a malformed query. A one-terminal demo runs the whole loop with only an API key.",
+    image: "./muse.svg",
+    link: "https://github.com/JeffMuter/muse",
   },
   {
     id: 2,
+    title: "Prism",
+    subtitle: "Golang, SQLite, OpenStreetMap",
+    description:
+      "A geolocated city-builder that runs entirely in the terminal, with ASCII graphics that scale to any screen. Your real GPS or WiFi location anchors a home base, terrain data from OpenStreetMap decides what you can build nearby, and workers called prismkin gather resources and bring back lore hidden around real-world landmarks.",
+    image: "./ar-game.jpeg",
+    link: "https://github.com/JeffMuter/prism",
+  },
+  {
+    id: 3,
     title: "Saorsa Blog",
     subtitle: "Hugo, Golang JavaScript, HTML, CSS",
     description:
       "A developer blog that I personally run. I write the articles, make the posts. Normally focusing on my journey as a programmer, from what I have been doing with my local developer community, project highlights, and deep dives into programming topics.",
     image: "./saorsadev.png",
     link: "https://saorsadev.com",
-  },
-  {
-    id: 3,
-    title: "Old School Chat Bot",
-    subtitle: "Java, Spring Boot, JavaScript, Vue, HTML, CSS",
-    description:
-      "This project showcases a chatbot that uses both OpenAI, and old school techniques of retaining context of user conversations to reply to users, either answering the user with the most accurate response, if their question related to one of the answers in the database, or if the input from the user wasn't accurate enough, we could borrow a response from OpenAI.",
-    image: "./te-chatbot.jpeg",
-    link: "https://github.com/JeffMuter/te-chat-bot",
   },
 ];
 
